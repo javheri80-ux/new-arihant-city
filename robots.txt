@@ -1,4 +1,4 @@
-# robots.txt for https://www.arihantcity.site/
+# robots.txt for https://arihant.city/
 # Target Entity: Arihant City (Kalyan-Bhiwandi Bypass, Bhiwandi, Maharashtra)
 
 User-agent: *
@@ -29,5 +29,5 @@ User-agent: Googlebot-Image
 Allow: /images/
 
 # XML Sitemap and Host declarations
-Sitemap: https://www.arihantcity.site/sitemap.xml
-Host: https://www.arihantcity.site
+Sitemap: https://arihant.city/sitemap.xml
+Host: https://arihant.city
